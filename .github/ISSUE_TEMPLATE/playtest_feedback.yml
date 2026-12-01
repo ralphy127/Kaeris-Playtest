@@ -1,0 +1,52 @@
+name: Playtest Feedback
+description: Share impressions on movement, combat, difficulty, visuals, and pacing
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for playing **Kaeris**! Honest feedback (both what felt great and what felt off) is super valuable.
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - macOS (Apple Silicon / arm64)
+        - macOS (Intel / x86_64)
+        - Linux (x86_64)
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Build Version
+      placeholder: "e.g. v0.1.0-gym"
+    validations:
+      required: true
+
+  - type: textarea
+    id: movement
+    attributes:
+      label: Movement & Controls Feel
+      description: How did jumping, wall-climb, dash, pogo, and general responsiveness feel?
+
+  - type: textarea
+    id: combat
+    attributes:
+      label: Combat, Parry & Difficulty
+      description: How did slashes, parry/riposte timing, momentum, enemies, and the boss feel?
+
+  - type: textarea
+    id: clarity
+    attributes:
+      label: Clarity, Visuals & Audio
+      description: Was anything confusing to figure out? How were readability, lighting, and sound levels?
+
+  - type: textarea
+    id: highlights
+    attributes:
+      label: Best Part vs. Most Frustrating Part
+      description: If you could keep one thing and change one thing right now, what would they be?

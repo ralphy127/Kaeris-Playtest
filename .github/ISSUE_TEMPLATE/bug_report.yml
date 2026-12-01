@@ -1,0 +1,60 @@
+name: Bug Report
+description: Report a crash, softlock, gameplay bug, or visual/audio glitch
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing **Kaeris**! Please fill out the details below so we can reproduce and fix the issue quickly.
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - macOS (Apple Silicon / arm64)
+        - macOS (Intel / x86_64)
+        - Linux (x86_64)
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Build Version
+      placeholder: "e.g. v0.1.0-gym"
+    validations:
+      required: true
+
+  - type: input
+    id: room
+    attributes:
+      label: Room / Location
+      placeholder: "e.g. HUB, Tutorial, Parkour, Combat, Gauntlet, Boss Arena"
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected to happen instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Enter room...
+        2. Perform action...
+        3. Observe bug...
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log File / Screenshots
+      description: |
+        Please drag & drop `kaeris.log` or screenshots here (if available).
+        - macOS: `~/Library/Application Support/Kaeris/Kaeris/kaeris.log`
+        - Linux: `~/.local/share/Kaeris/Kaeris/kaeris.log`
