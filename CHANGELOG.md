@@ -10,4 +10,4 @@ All notable playtest releases of **Kaeris** will be documented in this file.
 - Gym rooms (`HUB`, `Tutorial`, `Parkour`, `Combat`, `Gauntlet`, `Boss Arena`, `Victory`).
 - Multi-phase Golden Knight boss encounter.
 - Dynamic room lighting, atmosphere particles, combat VFX, and full audio mix.
-- Self-contained macOS (`arm64`, `x86_64`) and Linux (`x86_64`, `arm64`) builds.
+- Self-contained macOS (`arm64`, `x86_64`), Linux (`x86_64`, `arm64`), and Windows (`x86_64`) builds.

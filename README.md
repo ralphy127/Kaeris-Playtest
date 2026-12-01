@@ -16,6 +16,7 @@ Grab the latest archive from [**Releases**](https://github.com/ralphy127/Kaeris-
 |---|---|---|
 | **macOS (Apple Silicon — M1 / M2 / M3 / M4)** | `Kaeris-macos-arm64.zip` | macOS 12+ |
 | **macOS (Intel)** | `Kaeris-macos-x86_64.zip` | macOS 12+ |
+| **Windows (x86_64)** | `Kaeris-windows-x86_64.zip` | Windows 10 / 11 (64-bit) |
 | **Linux (x86_64)** | `Kaeris-linux-x86_64.tar.gz` | Ubuntu 22.04+ / modern distros |
 | **Linux (ARM64 / aarch64)** | `Kaeris-linux-arm64.tar.gz` | Ubuntu 22.04+ / ARM64 VMs & SBCs |
 
@@ -34,6 +35,11 @@ All required libraries (`SDL2`, `SDL2_image`) are bundled inside each package �
      xattr -dr com.apple.quarantine Kaeris.app
      open Kaeris.app
      ```
+
+### Windows (x86_64)
+1. Unzip `Kaeris-windows-x86_64.zip` anywhere.
+2. Open the `Kaeris` folder and double-click `Kaeris.exe`.
+3. If Windows SmartScreen warns about an unrecognized app on first launch, click **More info** → **Run anyway**.
 
 ### Linux (x86_64 / ARM64)
 ```bash
@@ -85,3 +91,4 @@ Please open an issue using one of the templates in [**Issues**](https://github.c
 The game automatically writes a log file on every run. Please attach it to bug reports whenever possible:
 - **macOS:** `~/Library/Application Support/Kaeris/Kaeris/kaeris.log`
 - **Linux:** `~/.local/share/Kaeris/Kaeris/kaeris.log`
+- **Windows:** `%APPDATA%\Kaeris\Kaeris\kaeris.log`
