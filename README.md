@@ -17,6 +17,7 @@ Grab the latest archive from [**Releases**](https://github.com/ralphy127/Kaeris-
 | **macOS (Apple Silicon — M1 / M2 / M3 / M4)** | `Kaeris-macos-arm64.zip` | macOS 12+ |
 | **macOS (Intel)** | `Kaeris-macos-x86_64.zip` | macOS 12+ |
 | **Linux (x86_64)** | `Kaeris-linux-x86_64.tar.gz` | Ubuntu 22.04+ / modern distros |
+| **Linux (ARM64 / aarch64)** | `Kaeris-linux-arm64.tar.gz` | Ubuntu 22.04+ / ARM64 VMs & SBCs |
 
 All required libraries (`SDL2`, `SDL2_image`) are bundled inside each package — no extra installations needed.
 
@@ -34,9 +35,9 @@ All required libraries (`SDL2`, `SDL2_image`) are bundled inside each package �
      open Kaeris.app
      ```
 
-### Linux (x86_64)
+### Linux (x86_64 / ARM64)
 ```bash
-tar -xzf Kaeris-linux-x86_64.tar.gz
+tar -xzf Kaeris-linux-<arch>.tar.gz
 cd Kaeris
 ./run.sh
 ```

@@ -16,6 +16,7 @@ body:
         - macOS (Apple Silicon / arm64)
         - macOS (Intel / x86_64)
         - Linux (x86_64)
+        - Linux (ARM64 / aarch64)
     validations:
       required: true
 
